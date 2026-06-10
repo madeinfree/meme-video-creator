@@ -1,0 +1,20 @@
+:root {
+  --bg: #14121a;
+  --card: #1e1b27;
+  --border: #353043;
+  --text: #d8d4e3;
+  --text-h: #ffffff;
+  --accent: #b07cff;
+  --accent-bg: rgba(176, 124, 255, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, 'PingFang TC', 'Noto Sans TC', sans-serif;
+}
